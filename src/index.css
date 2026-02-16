@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: darkblue;
+}
+
+header {
+  background: lightgray;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
