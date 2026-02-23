@@ -5,6 +5,7 @@ import './App.css'
 import Card from './Component/Card'
 import Header from './Component/Header'
 import Footer from './Component/Footer'
+import Counter from './Component/Counter'
 function App() {
   const [count, setCount] = useState(0)
   var emp1=["usama","fullstack","skardu"]
@@ -17,9 +18,8 @@ function App() {
   return (
     <>
     <Header data={message}/>
-    <div className='flex justify-evenly w-screen mt-20'>
-    <Card data={emp1}/>
-    <Card data={emp2}/>
+    <div className='flex justify-evenly w-screen mt-20 mb-14'>
+   <Counter/>
     </div>
     <Footer data={footer}/>
 
