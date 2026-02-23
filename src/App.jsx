@@ -7,6 +7,7 @@ import Header from './Component/Header'
 import Footer from './Component/Footer'
 import Counter from './Component/Counter'
 import TextPreview from './Component/TextPreview'
+import ListRendering from './Component/ListRendering'
 function App() {
   const [count, setCount] = useState(0)
   var emp1=["usama","fullstack","skardu"]
@@ -20,7 +21,7 @@ function App() {
     <>
     <Header data={message}/>
     <div className='flex justify-evenly w-screen mt-20 mb-14'>
-   <TextPreview/>
+   <ListRendering/>
     </div>
     <Footer data={footer}/>
 
