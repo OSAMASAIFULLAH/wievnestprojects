@@ -8,6 +8,7 @@ import Footer from './Component/Footer'
 import Counter from './Component/Counter'
 import TextPreview from './Component/TextPreview'
 import ListRendering from './Component/ListRendering'
+import TodoComponent from './Component/TOdoComponent'
 function App() {
   const [count, setCount] = useState(0)
   var emp1=["usama","fullstack","skardu"]
@@ -20,8 +21,8 @@ function App() {
   return (
     <>
     <Header data={message}/>
-    <div className='flex justify-evenly w-screen mt-20 mb-14'>
-   <ListRendering/>
+    <div className='flex justify-evenly w-screen mt-20 mb-14 '>
+   <TodoComponent/>
     </div>
     <Footer data={footer}/>
 
