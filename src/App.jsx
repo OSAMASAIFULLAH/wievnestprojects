@@ -9,10 +9,23 @@ import Counter from './Component/Counter'
 import TextPreview from './Component/TextPreview'
 import ListRendering from './Component/ListRendering'
 import TodoComponent from './Component/TOdoComponent'
+import Login from './Component/Login'
+import Home from './Component/Home'
 function App() {
   const [count, setCount] = useState(0)
   var emp1=["usama","fullstack","skardu"]
   var emp2=["Adil","fullstack","lahore"]
+  let [showbtn,setshowbtn]=useState(false)
+  let [isLogin,setisLogin]=useState(false)
+  let handleLogIn=()=>{
+       setisLogin(true)
+       setshowbtn(true)
+       console.log(isLogin) 
+  }
+  let handleLogout=()=>{
+     setisLogin(false)
+       setshowbtn(false)
+  }
 
   var footer=["Aboutus","contact","job","presskit"]
   var message="wievnest"
@@ -20,9 +33,12 @@ function App() {
 
   return (
     <>
-    <Header data={message}/>
+    <Header data={message} showLbtn={showbtn} logoutHandle={handleLogout}/>
     <div className='flex justify-evenly w-screen mt-20 mb-14 '>
-   <TodoComponent/>
+    {
+      isLogin?<Home />:<Login LoginHandle={handleLogIn}/>
+    }
+   
     </div>
     <Footer data={footer}/>
 
