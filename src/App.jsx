@@ -38,11 +38,8 @@ function App() {
   return (
     <>
     <Header data={message} showLbtn={showbtn} logoutHandle={handleLogout}/>
-    <div className='flex justify-evenly w-screen '>
-      <Mycontext.Provider value={{count,setCount}}>
-   <Counter/>
-   <Users/>
-   </Mycontext.Provider>
+    <div className='flex  w-screen h-screen items-center justify-center bg-gray-300'>
+      <User/>
     </div>
     <Footer data={footer}/>
 
