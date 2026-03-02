@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import React, { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
@@ -14,7 +14,9 @@ import Home from './Component/Home'
 import User from './Component/User'
 import Child from './Component/Child'
 import Users from './Component/Users'
+export const Mycontext=React.createContext(); 
 function App() {
+  
   const [count, setCount] = useState(0)
   var emp1=["usama","fullstack","skardu"]
   var emp2=["Adil","fullstack","lahore"]
@@ -32,14 +34,15 @@ function App() {
 
   var footer=["Aboutus","contact","job","presskit"]
   var message="wievnest"
-
-
+   
   return (
     <>
     <Header data={message} showLbtn={showbtn} logoutHandle={handleLogout}/>
     <div className='flex justify-evenly w-screen '>
+      <Mycontext.Provider value={{count,setCount}}>
    <Counter/>
    <Users/>
+   </Mycontext.Provider>
     </div>
     <Footer data={footer}/>
 
