@@ -12,6 +12,8 @@ import TodoComponent from './Component/TOdoComponent'
 import Login from './Component/Login'
 import Home from './Component/Home'
 import User from './Component/User'
+import Child from './Component/Child'
+import Users from './Component/Users'
 function App() {
   const [count, setCount] = useState(0)
   var emp1=["usama","fullstack","skardu"]
@@ -36,11 +38,8 @@ function App() {
     <>
     <Header data={message} showLbtn={showbtn} logoutHandle={handleLogout}/>
     <div className='flex justify-evenly w-screen '>
-    {/* {
-      isLogin?<Home />:<Login LoginHandle={handleLogIn}/>
-    } */}
-    <User/>
-   
+   <Counter/>
+   <Users/>
     </div>
     <Footer data={footer}/>
 
