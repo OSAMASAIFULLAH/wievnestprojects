@@ -14,6 +14,10 @@ import Home from './Component/Home'
 import User from './Component/User'
 import Child from './Component/Child'
 import Users from './Component/Users'
+import Homes from './Task10Components/Homes'
+import { BrowserRouter, Route, Router, Routes } from 'react-router-dom'
+import About from './Task10Components/About'
+import Contect from './Task10Components/Contect'
 export const Mycontext=React.createContext(); 
 function App() {
   
@@ -37,11 +41,19 @@ function App() {
    
   return (
     <>
-    <Header data={message} showLbtn={showbtn} logoutHandle={handleLogout}/>
+   {/* <Header data={message} showLbtn={showbtn} logoutHandle={handleLogout}/> */}
     <div className='flex  w-screen h-screen items-center justify-center bg-gray-300'>
-      <User/>
+      <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Homes/>}/>
+        <Route path="/About" element={<About/>}/>
+        <Route path='/contect' element={<Contect/>}/>
+      </Routes>
+    </BrowserRouter>
     </div>
-    <Footer data={footer}/>
+    {/* <Footer data={footer}/>  */}
+    
+   
 
     </>
   )
